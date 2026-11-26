@@ -1,5 +1,5 @@
 # Kurs 04 · AB4 Datenbank und ORM
-Hallo TEKO
+Feature B
 
 Die Beiträge-API aus AB3 speichert die Beiträge jetzt in PostgreSQL.
 Die vier Datenbankabfragen liegen in `src/db/posts.ts`. PostgreSQL
