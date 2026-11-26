@@ -1,0 +1,23 @@
+{
+  "name": "kurs-04",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.ts",
+    "demo": "bun run demo.ts",
+    "check": "tsc --noEmit",
+    "migrate": "bun --bun x drizzle-kit migrate",
+    "demo:transaction": "bun run transaction-demo.ts"
+  },
+  "dependencies": {
+    "drizzle-orm": "^0.45.4",
+    "express": "5",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/express": "5",
+    "@types/pg": "^8.23.1",
+    "drizzle-kit": "^0.31.11",
+    "typescript": "^7.0.2"
+  }
+}
